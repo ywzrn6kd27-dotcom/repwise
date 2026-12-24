@@ -1,0 +1,17 @@
+{
+  "name": "Repwise Personal Training Studio",
+  "short_name": "Repwise",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#101b19",
+  "theme_color": "#101b19",
+  "icons": [
+    {
+      "src": "/repwise.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
