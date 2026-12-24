@@ -1,17 +1,1 @@
-{
-  "name": "Repwise Personal Training Studio",
-  "short_name": "Repwise",
-  "start_url": "/",
-  "scope": "/",
-  "display": "standalone",
-  "background_color": "#101b19",
-  "theme_color": "#101b19",
-  "icons": [
-    {
-      "src": "/repwise.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
-  ]
-}
+{"name":"Repwise Personal Training Studio","short_name":"Repwise","start_url":"/repwise/","scope":"/repwise/","display":"standalone","background_color":"#101b18","theme_color":"#101b18","icons":[{"src":"/repwise/repwise.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
